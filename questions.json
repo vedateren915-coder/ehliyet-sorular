@@ -1,0 +1,437 @@
+[
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440001",
+    "text": "Otoyollarda azami hız kaç km/s'dir?",
+    "options": ["90 km/s", "110 km/s", "120 km/s", "130 km/s"],
+    "correctIndex": 2,
+    "category": "Trafik Kuralları",
+    "explanation": "Binek otomobiller için otoyol azami hız sınırı 120 km/s'dir.",
+    "difficulty": "Kolay",
+    "imageName": null,
+    "imageURL": null
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440002",
+    "text": "Kırmızı kenarlı üçgen işaret hangi kategoriye aittir?",
+    "options": ["Emir işaretleri", "Yasak işaretleri", "Tehlike işaretleri", "Bilgi işaretleri"],
+    "correctIndex": 2,
+    "category": "Trafik İşaretleri",
+    "explanation": "Kırmızı kenarlı üçgen işaretler tehlike uyarısı verir.",
+    "difficulty": "Kolay",
+    "imageName": "exclamationmark.triangle.fill",
+    "imageURL": null
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440003",
+    "text": "İki araç aynı anda dört yol kavşağına gelirse kim önce geçer?",
+    "options": ["Hızlı gelen araç", "Sağdan gelen araç", "Soldan gelen araç", "Büyük araç"],
+    "correctIndex": 1,
+    "category": "Trafik Kuralları",
+    "explanation": "İşaretsiz kavşaklarda sağdan gelen araç önceliklidir.",
+    "difficulty": "Orta",
+    "imageName": "arrow.triangle.branch",
+    "imageURL": null
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440004",
+    "text": "Bilinçsiz nefes alan yaralı hangi pozisyona alınır?",
+    "options": ["Yüzüstü", "Sırtüstü düz", "Kurtarma pozisyonu (yan yatış)", "Oturur"],
+    "correctIndex": 2,
+    "category": "İlk Yardım",
+    "explanation": "Bilinçsiz ama nefes alan yaralı lateral / kurtarma pozisyonuna alınır.",
+    "difficulty": "Orta",
+    "imageName": "figure.fall",
+    "imageURL": null
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440005",
+    "text": "ABS sistemi ne işe yarar?",
+    "options": ["Frenleme mesafesini sıfırlar", "Ani frenlemede lastiklerin kilitlenmesini önler", "Motor devir sayısını sınırlar", "Virajlarda otomatik yavaşlar"],
+    "correctIndex": 1,
+    "category": "Motor ve Araç Bilgisi",
+    "explanation": "ABS, acil frenlemede lastiklerin kilitlenmesini engelleyerek direksiyon kontrolünü korur.",
+    "difficulty": "Kolay",
+    "imageName": "brake.signal.and.car",
+    "imageURL": null
+  },
+  {
+    "id": "8a82193b-08b9-4fc6-91a6-b47940b52b64",
+    "text": "Elektrik akımına kapılmış bir kişiyi kurtarırken sürücü ilk olarak ne yapmalıdır?",
+    "options": [
+      "Kişiyi elinden tutup hızla çekmek",
+      "Mümkünse akımı kesmek veya yalıtkan bir cisimle kişiyi akımdan ayırmak",
+      "Kişiye su dökerek soğutmak",
+      "Kişiyi sırtüstü yatırıp bacaklarını kaldırmak"
+    ],
+    "correctIndex": 1,
+    "category": "İlk Yardım",
+    "explanation": "Elektrik çarpmasında ilk iş kaynağı kesmek; mümkün değilse tahta, plastik gibi yalıtkan bir cisimle kişiyi akımdan ayırmaktır. Aksi hâlde kurtarmaya çalışan kişi de akıma kapılabilir.",
+    "difficulty": "Orta",
+    "imageName": "bolt.trianglebadge.exclamation",
+    "imageURL": null
+  },
+  {
+    "id": "888cc258-69f4-4386-a4ea-e5d9c3926984",
+    "text": "Sıcak havalarda uzun süre araç kullanan bir sürücüde aşırı terleme, halsizlik ve baş dönmesi görülüyorsa bu durumun en olası nedeni nedir?",
+    "options": [
+      "Kan basıncının aniden yükselmesi",
+      "Terleme yoluyla aşırı su ve tuz kaybı",
+      "Solunum hızının azalması",
+      "Vücut sıcaklığının düşmesi"
+    ],
+    "correctIndex": 1,
+    "category": "İlk Yardım",
+    "explanation": "Sıcak çarpmasına bağlı bitkinlik, aşırı terleme sonucu oluşan su ve tuz (elektrolit) kaybından kaynaklanır.",
+    "difficulty": "Orta",
+    "imageName": "thermometer.sun.fill",
+    "imageURL": null
+  },
+  {
+    "id": "fe1e2889-601b-4fd3-b78e-471af915be6f",
+    "text": "Bir kazazedede nabzın hızlı ve zayıf olması, deride solukluk ve soğuk terleme görülmesi hangi durumun belirtisidir?",
+    "options": ["Şok", "Düşük tansiyon olmadan bayılma", "Sıcak çarpması", "Hipertansiyon krizi"],
+    "correctIndex": 0,
+    "category": "İlk Yardım",
+    "explanation": "Hızlı-zayıf nabız, soluk ve soğuk-terli deri şokun klasik belirtileridir; dolaşım yetersizliğine işaret eder.",
+    "difficulty": "Zor",
+    "imageName": "waveform.path.ecg",
+    "imageURL": null
+  },
+  {
+    "id": "0c8734dd-bce5-4703-a451-42eef62931b3",
+    "text": "Bacaktan ciddi şekilde kanayan bir yaralıda kanamayı azaltmak için öncelikle ne yapılmalıdır?",
+    "options": [
+      "Yara üzerine doğrudan ve sürekli baskı uygulamak",
+      "Yarayı bol suyla yıkamak",
+      "Bacağı kalp seviyesinin altına indirmek",
+      "Yaraya doğrudan buz koymak"
+    ],
+    "correctIndex": 0,
+    "category": "İlk Yardım",
+    "explanation": "Ciddi kanamalarda ilk ve en etkili yöntem, temiz bir bezle yara üzerine doğrudan ve sürekli baskı uygulamaktır.",
+    "difficulty": "Kolay",
+    "imageName": "bandage.fill",
+    "imageURL": null
+  },
+  {
+    "id": "83e73386-268e-4817-9ccf-be8074217675",
+    "text": "Demir yolu hemzemin geçidinde bariyer kapalıyken sürücü ne yapmalıdır?",
+    "options": [
+      "Bariyerin açılmasını bekleyerek durmak",
+      "Bariyer kapanmadan hızla geçmeye çalışmak",
+      "Korna çalarak geçiş hakkı istemek",
+      "Bariyeri kaldırıp geçmek"
+    ],
+    "correctIndex": 0,
+    "category": "Trafik Kuralları",
+    "explanation": "Bariyer kapalıyken geçit kesinlikle kullanılamaz; sürücü bariyer açılana kadar güvenli bir mesafede durmak zorundadır.",
+    "difficulty": "Kolay",
+    "imageName": "tram.fill",
+    "imageURL": null
+  },
+  {
+    "id": "766a83e1-8912-470f-8192-5fd5e2887f1b",
+    "text": "Bir sürücü manevra yapmadan (şerit değiştirme, dönüş vb.) önce nelere dikkat etmelidir?",
+    "options": [
+      "Sadece arka aynaya bakmak yeterlidir",
+      "Ön, yan ve arka trafiği kontrol edip uygun zamanda sinyal vermek",
+      "Manevraya başladıktan sonra sinyal vermek",
+      "Sinyal vermeden hızlıca manevrayı tamamlamak"
+    ],
+    "correctIndex": 1,
+    "category": "Trafik Kuralları",
+    "explanation": "Güvenli manevra için önce çevredeki trafik tüm yönlerden kontrol edilmeli, ardından sinyal verilerek manevra yapılmalıdır.",
+    "difficulty": "Orta",
+    "imageName": "arrow.left.arrow.right.circle.fill",
+    "imageURL": null
+  },
+  {
+    "id": "88d5a7bc-eb1c-479b-9d78-9d13295fa413",
+    "text": "Geceleyin önündeki aracı yakından takip eden bir sürücü hangi farları kullanmalıdır?",
+    "options": ["Uzun far", "Sis farı", "Park lambası", "Kısa far"],
+    "correctIndex": 3,
+    "category": "Trafik Kuralları",
+    "explanation": "Öndeki aracı yakından takip ederken uzun far kullanmak sürücüyü kör edebilir; bu durumda kısa far kullanılmalıdır.",
+    "difficulty": "Kolay",
+    "imageName": "lightbulb.fill",
+    "imageURL": null
+  },
+  {
+    "id": "fd4bfbfc-61f6-48c3-9a48-4a71061b5d1c",
+    "text": "Akaryakıt istasyonundan ana yola çıkmak isteyen bir araç sürücüsü, ana yoldan gelen araçlara göre nasıl davranmalıdır?",
+    "options": [
+      "Korna çalarak yoldaki aracı uyarmalı",
+      "Hızla çıkış yaparak yol almalı",
+      "Ana yoldaki aracın geçmesini bekledikten sonra çıkmalı",
+      "Selektör yaparak öncelik talep etmeli"
+    ],
+    "correctIndex": 2,
+    "category": "Trafik Kuralları",
+    "explanation": "Tali bir yoldan (istasyon çıkışı gibi) ana yola çıkan araç, ana yoldaki trafiğe öncelik vermek zorundadır.",
+    "difficulty": "Orta",
+    "imageName": "fuelpump.fill",
+    "imageURL": null
+  },
+  {
+    "id": "9e69b3a1-8057-46b6-b358-4532e30f97f2",
+    "text": "Şerit değiştirme işlemi sürücüler tarafından hangi amaçlarla yapılabilir?",
+    "options": [
+      "Sadece park etmek için",
+      "Geçme ve dönme amacıyla",
+      "Sadece duraklamak için",
+      "Trafik sıkışıklığında rastgele"
+    ],
+    "correctIndex": 1,
+    "category": "Trafik Kuralları",
+    "explanation": "Şerit değiştirme; öndeki aracı geçmek veya dönüş yapmak gibi gerekli ve güvenli durumlarda yapılmalıdır.",
+    "difficulty": "Kolay",
+    "imageName": "arrow.up.and.down.and.arrow.left.and.right",
+    "imageURL": null
+  },
+  {
+    "id": "8df54ae9-1a20-443e-908a-8c972562bf62",
+    "text": "Trafiğin düzenlenmesinde aşağıdakilerden hangisi en yüksek önceliğe sahiptir?",
+    "options": ["Yer işaretleri (yol çizgileri)", "Trafik levhaları", "Işıklı trafik sinyalizasyonu", "Trafik görevlisinin işaretleri"],
+    "correctIndex": 3,
+    "category": "Trafik Kuralları",
+    "explanation": "Öncelik sıralaması: önce trafik görevlisinin işaretleri, sonra ışıklı sinyalizasyon, ardından levhalar ve en son yer işaretleridir.",
+    "difficulty": "Orta",
+    "imageName": "figure.wave",
+    "imageURL": null
+  },
+  {
+    "id": "68ee8ca1-fb8c-4e0d-a2c7-9b4983d6d05d",
+    "text": "Bir aracın 2 saniyelik sürede alacağı yol, hangi mesafenin hesaplanmasında temel referans olarak kullanılır?",
+    "options": ["Fren mesafesi", "İntikal (tepki) mesafesi", "Takip mesafesi", "Görüş mesafesi"],
+    "correctIndex": 2,
+    "category": "Trafik Kuralları",
+    "explanation": "Güvenli takip mesafesi belirlenirken, aracın belirli bir sürede (genellikle 2 sn) alacağı yol referans alınır.",
+    "difficulty": "Zor",
+    "imageName": "arrow.left.and.right.righttriangle.left.righttriangle.right.fill",
+    "imageURL": null
+  },
+  {
+    "id": "d43ac710-e2ce-44a6-97fc-f3f3a52d83e8",
+    "text": "İniş eğimli bir yolda seyreden sürücü için aşağıdakilerden hangisi tehlikelidir?",
+    "options": [
+      "Düşük viteste seyretmek",
+      "Motor freninden yararlanmak",
+      "Vitesi boşa alarak seyretmek",
+      "Hızı kontrollü tutmak"
+    ],
+    "correctIndex": 2,
+    "category": "Trafik Kuralları",
+    "explanation": "İnişte vitesi boşa almak motor freninden yararlanmayı engeller ve aracın kontrolsüz hızlanmasına yol açabileceğinden tehlikelidir.",
+    "difficulty": "Orta",
+    "imageName": "arrow.down.right",
+    "imageURL": null
+  },
+  {
+    "id": "a9836afa-bc03-461d-84c2-6e218a1596a6",
+    "text": "Gösterge panelinde şarj (akü) ikaz lambası sürekli yanıyorsa bu durum neyi gösterir?",
+    "options": [
+      "Yakıt seviyesi düşük",
+      "Akü şarj olmuyor veya elektrik sistemi arızalı",
+      "Motor yağı eksik",
+      "Lastik basıncı düşük"
+    ],
+    "correctIndex": 1,
+    "category": "Motor ve Araç Bilgisi",
+    "explanation": "Şarj lambası, alternatörün akünün şarjını yeterince sağlayamadığını veya elektrik sisteminde bir sorun olduğunu gösterir.",
+    "difficulty": "Kolay",
+    "imageName": "battery.0percent",
+    "imageURL": null
+  },
+  {
+    "id": "ad16cb83-b173-437b-8f27-833eb4613e6a",
+    "text": "Radyatöre konulan antifrizin temel görevi nedir?",
+    "options": [
+      "Yakıt tüketimini azaltmak",
+      "Motor yağını temizlemek",
+      "Soğutma sıvısının donmasını ve kaynamasını önlemek",
+      "Egzoz gazını filtrelemek"
+    ],
+    "correctIndex": 2,
+    "category": "Motor ve Araç Bilgisi",
+    "explanation": "Antifriz, soğutma sıvısının kışın donmasını, yazın ise kaynama noktasının üzerine çıkmasını önler.",
+    "difficulty": "Kolay",
+    "imageName": "snowflake",
+    "imageURL": null
+  },
+  {
+    "id": "690ec977-cfee-4f09-aa01-3dd890b4a756",
+    "text": "Motor çalışırken yağ basıncı ikaz lambası yanıyorsa sürücü ne yapmalıdır?",
+    "options": [
+      "Hızlanarak servise gitmek",
+      "Aracı en kısa sürede güvenli bir yere çekip motoru durdurmak",
+      "Yağ seviyesini sürüş bittikten sonra kontrol etmek",
+      "Klimayı kapatıp devam etmek"
+    ],
+    "correctIndex": 1,
+    "category": "Motor ve Araç Bilgisi",
+    "explanation": "Yağ basıncı ikazı ciddi bir motor arızasına işaret edebilir; motor hasarını önlemek için araç hemen durdurulmalıdır.",
+    "difficulty": "Orta",
+    "imageName": "exclamationmark.engine",
+    "imageURL": null
+  },
+  {
+    "id": "c287301a-d6fe-4629-b695-db79a37e91c5",
+    "text": "Yakıt sisteminde su veya kir bulunması motorun çalışmasını nasıl etkiler?",
+    "options": [
+      "Motor daha güçlü çalışır",
+      "Motor düzensiz çalışır, tekleme yapar",
+      "Yakıt tüketimi azalır",
+      "Motor sesi tamamen kesilir, hiçbir etkisi olmaz"
+    ],
+    "correctIndex": 1,
+    "category": "Motor ve Araç Bilgisi",
+    "explanation": "Yakıttaki yabancı maddeler enjektör ve yakıt sistemini etkileyerek motorun düzensiz çalışmasına ve teklemesine yol açar.",
+    "difficulty": "Orta",
+    "imageName": "drop.triangle.fill",
+    "imageURL": null
+  },
+  {
+    "id": "c7118145-bd53-40de-977f-423c5bc1ace8",
+    "text": "Akü takviyesi yapılırken kutup başları nasıl bağlanmalıdır?",
+    "options": [
+      "Artı kutup, eksi kutupla bağlanmalı",
+      "Artı kutup artıyla, eksi kutup eksiyle bağlanmalı",
+      "Her iki kutup şaseye bağlanmalı",
+      "Bağlantı sırası önemli değildir"
+    ],
+    "correctIndex": 1,
+    "category": "Motor ve Araç Bilgisi",
+    "explanation": "Akü takviyesinde artı kutup artı, eksi kutup eksi ile bağlanmalıdır; ters bağlantı elektrik sistemine ciddi hasar verebilir.",
+    "difficulty": "Orta",
+    "imageName": "bolt.batteryblock.fill",
+    "imageURL": null
+  },
+  {
+    "id": "6a71db09-4ef3-43b2-b4b8-476565cb9569",
+    "text": "Lastik basıncının üreticinin önerdiği değerin altında olması aracı nasıl etkiler?",
+    "options": [
+      "Yakıt tüketimi azalır, lastik ömrü uzar",
+      "Yakıt tüketimi artar, lastik kenarları hızlı aşınır",
+      "Fren performansı iyileşir",
+      "Aracın hızı artar"
+    ],
+    "correctIndex": 1,
+    "category": "Motor ve Araç Bilgisi",
+    "explanation": "Düşük lastik basıncı yuvarlanma direncini artırarak yakıt tüketimini yükseltir ve lastik kenarlarının hızlı aşınmasına neden olur.",
+    "difficulty": "Kolay",
+    "imageName": "gauge.with.dots.needle.50percent",
+    "imageURL": null
+  },
+  {
+    "id": "45e4a50c-03ed-4e92-b19c-2c77230e0328",
+    "text": "Trafik kazasına karışan ve kusurlu bulunan bir sürücü için aşağıdakilerden hangisi söylenebilir?",
+    "options": [
+      "Sadece maddi hasar varsa hiçbir sorumluluğu yoktur",
+      "Kusuru oranında hukuki ve gerekirse cezai sorumluluk taşır",
+      "Sigortası varsa hiçbir sorumluluğu kalmaz",
+      "Sorumluluk tamamen karşı tarafa aittir"
+    ],
+    "correctIndex": 1,
+    "category": "Ceza ve Sorumluluk",
+    "explanation": "Kazada kusurlu bulunan sürücü, kusur oranına göre hukuki (tazminat) ve duruma göre cezai sorumluluk taşır.",
+    "difficulty": "Orta",
+    "imageName": "scale.3d",
+    "imageURL": null
+  },
+  {
+    "id": "b298c44a-5ee3-4b03-8151-b807cc7aac3f",
+    "text": "Sürücü belgesi olmadan trafiğe çıkan bir kişi tespit edilirse aşağıdakilerden hangisi uygulanır?",
+    "options": [
+      "Sadece sözlü uyarı yapılır",
+      "Araç trafikten men edilir ve idari para cezası uygulanır",
+      "Hiçbir işlem yapılmaz",
+      "Sadece aracın plakası sökülür"
+    ],
+    "correctIndex": 1,
+    "category": "Ceza ve Sorumluluk",
+    "explanation": "Ehliyetsiz araç kullanmak idari para cezası gerektirir ve araç trafikten men edilerek bağlanır.",
+    "difficulty": "Kolay",
+    "imageName": "exclamationmark.shield.fill",
+    "imageURL": null
+  },
+  {
+    "id": "de877030-1e99-4473-bc99-b32268ed184a",
+    "text": "Bir yaya geçidine yaklaşan sürücü, geçitte yürümekte olan bir yaya görürse ne yapmalıdır?",
+    "options": [
+      "Korna çalarak yayayı uyarıp geçmek",
+      "Hızını artırarak yayadan önce geçmek",
+      "Yavaşlayıp gerekirse durarak yayanın güvenle geçmesini sağlamak",
+      "Şerit değiştirip yayayı görmezden gelmek"
+    ],
+    "correctIndex": 2,
+    "category": "Trafik İşaretleri",
+    "explanation": "Yaya geçidinde yayalar önceliklidir; sürücü yavaşlamalı, gerekiyorsa durarak yayanın güvenle geçmesini sağlamalıdır.",
+    "difficulty": "Kolay",
+    "imageName": "figure.walk.circle.fill",
+    "imageURL": null
+  },
+  {
+    "id": "8154ddfa-872c-4756-b166-a366afe7ec86",
+    "text": "Mavi zeminli, beyaz sembollü dairesel trafik işaretleri genel olarak neyi belirtir?",
+    "options": [
+      "Tehlikeyi",
+      "Yasağı",
+      "Yapılması zorunlu olan hareketi (emir)",
+      "Sadece bilgi amaçlı yön gösterir"
+    ],
+    "correctIndex": 2,
+    "category": "Trafik İşaretleri",
+    "explanation": "Mavi zeminli daire işaretler emir işaretleridir; belirtilen hareketin (örneğin düz git, sağa dön) zorunlu olduğunu bildirir.",
+    "difficulty": "Orta",
+    "imageName": "arrow.up.circle.fill",
+    "imageURL": null
+  },
+  {
+    "id": "071efd4e-11c7-4702-ab20-6cc006bf303e",
+    "text": "Bir yolda 'sollama yasaktır' levhası gördükten sonra bu yasak ne zamana kadar geçerlidir?",
+    "options": [
+      "Sadece o levhanın bulunduğu noktada",
+      "Yasağın kalktığını belirten bir levha görülene kadar",
+      "1 km sonra otomatik olarak kalkar",
+      "Sadece gündüz saatlerinde geçerlidir"
+    ],
+    "correctIndex": 1,
+    "category": "Trafik İşaretleri",
+    "explanation": "Yasaklama işaretleri, o yasağın sona erdiğini bildiren bir başka levha görülene kadar geçerliliğini sürdürür.",
+    "difficulty": "Orta",
+    "imageName": "arrow.left.and.right",
+    "imageURL": null
+  },
+  {
+    "id": "a283f54b-4f06-495d-a6b4-03dc89994c7f",
+    "text": "Bir kazazedenin solunumu durmuşsa ancak kalbi atıyorsa ilk yardımda öncelik ne olmalıdır?",
+    "options": [
+      "Sadece göğüs basısı yapmak",
+      "Kurtarma nefesi (suni solunum) vermek",
+      "Kazazedeyi hareket ettirip canlandırmaya çalışmak",
+      "Hiçbir şey yapmadan ambulansı beklemek"
+    ],
+    "correctIndex": 1,
+    "category": "İlk Yardım",
+    "explanation": "Kalp atımı varsa ancak solunum durmuşsa, dokuların oksijensiz kalmaması için kurtarma nefesi öncelikli olarak verilmelidir.",
+    "difficulty": "Zor",
+    "imageName": "lungs.fill",
+    "imageURL": null
+  },
+  {
+    "id": "bf7b05fd-a080-4ed7-a05b-c74d6a28967e",
+    "text": "Açık kırığı olan bir kazazedeye ilk yardım sırasında aşağıdakilerden hangisi yapılmamalıdır?",
+    "options": [
+      "Kırık bölgeyi hareketsiz hâlde tespit etmek",
+      "Açıkta kalan kemiği yerine itmeye çalışmak",
+      "Yara üzerini temiz bir bezle örtmek",
+      "Kazazedeyi sakinleştirmek"
+    ],
+    "correctIndex": 1,
+    "category": "İlk Yardım",
+    "explanation": "Açık kırıklarda dışarı çıkan kemiği yerine itmeye çalışmak enfeksiyon ve ek doku hasarına yol açabileceğinden kesinlikle yapılmamalıdır.",
+    "difficulty": "Orta",
+    "imageName": "figure.stand",
+    "imageURL": null
+  }
+]
